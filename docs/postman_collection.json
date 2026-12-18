@@ -46,8 +46,8 @@
       "name": "Delete Food Item",
       "request": {
         "method": "DELETE",
-        "url
-}
+        "url": "http://localhost:3000/api/foods/<ITEM_ID>"
+      }
     }
   ]
 }
