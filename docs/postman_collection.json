@@ -1,0 +1,53 @@
+﻿{
+  "info": {
+    "name": "Foods REST API (MongoDB)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/health"
+      }
+    },
+    {
+      "name": "Get All Foods",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/foods"
+      }
+    },
+    {
+      "name": "Create Food Item",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Pizza\",\n  \"category\": \"Fast Food\",\n  \"price\": 299,\n  \"available\": true\n}"
+        },
+        "url": "http://localhost:3000/api/foods"
+      }
+    },
+    {
+      "name": "Update Food Item",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 279\n}"
+        },
+        "url": "http://localhost:3000/api/foods/<ITEM_ID>"
+      }
+    },
+    {
+      "name": "Delete Food Item",
+      "request": {
+        "method": "DELETE",
+        "url
+}
+    }
+  ]
+}
