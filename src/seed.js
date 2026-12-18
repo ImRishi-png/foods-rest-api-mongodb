@@ -1,4 +1,11 @@
-﻿require('dotenv').config();
+﻿# API Testing Guide
+
+## 1. Seed Sample Data
+Populate MongoDB with initial menu items (`Pizza`, `Veg Burger`, `Cold Coffee`):
+```bash
+node src/seed.js# Commit 12: src/seed.js (Seed script with sample items)
+@'
+require('dotenv').config();
 const mongoose = require('mongoose');
 const Food = require('./models/Food');
 
